@@ -1,0 +1,89 @@
+%%
+\documentclass[12pt, oneside, letterpaper]{book}
+%%
+%
+%%
+%%% DOCUMENT START
+\input{preamble} % Moved to another file for ease of updating
+\begin{document}
+%%
+%
+%%
+%%% Document Setup Settings
+%%
+\pagestyle{fancy} % Set the page style to "fancy"...
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead{}
+\fancyhead[R]{Page \thepage}
+\fancyfoot{} % clear all footer fields
+\renewcommand{\footrulewidth}{0.1pt}
+\fancyfoot[L]{Truman Science Center}
+\fancyfoot[C]{Title}
+\fancyfoot[R]{15 April 2026}
+%%
+%
+%% Title Set up
+ \styleTitle{Solubility and Precipitation Reactions}
+%%
+%
+%%
+%%% START TO DOCUMENT TEXT
+%%
+\section{Precipitation Reactions}
+
+Precipitation reactions are those that start with aqueous (dissolved) reactants and end with at least one product that is solid (aka the precipitate). These reactions tend to be double displacement reactions where the cations of each reactant bonds to the anion of the other reactant. An example of a double displacement reaction is shown below. 
+
+\begin{center}
+   {\ce{AB(aq) + CD(aq) -> AD(s) + BC(aq)}} 
+\end{center}
+
+Be careful of phase markers! These indicate whether the compound is gaseous, liquid, solid, or aqueous. These phases are represented by subscripted (g), (l), (s), and (aq) respectively. Precipitation reactions typically only use the (aq) and (s) markers. 
+
+ Generally, a salt is a solid ionic compound. Sodium Chloride (NaCl) or table salt is an ionic compound that dissolves in water, so NaCl is a soluble salt. Salt solubility trends are summarized in the table below. 
+
+ \subsection{Solubility Practice}
+Using the solubility rules below, which of the following compounds are soluble?
+
+1) \ce{NaOH}
+\parskip = 2.2cm
+
+2) \ce{PbCl2}
+
+3) \ce{Ag3PO4}
+
+4) \ce{MgCO3}
+
+\parskip = 12pt
+
+\input{solubility_rule_figure}
+
+\newpage
+
+\section{Complete and Net Ionic Equations}
+
+Precipitation Reactions tend to have ions which start in the aqueous state and end in the aqueous state. They are not truly bound to anything when they are in the aqueous state even if they are often written like they are. The only compound in a precipitation reaction that is truly bound together is the precipitate. To show all this, we can write \emph{complete ionic equations} where each aqueous ionic compound is written as its individual ions like in the example below. When doing this, be sure to not separate the parts of a polyatomic ion or solid compounds. 
+\begin{align*}
+    \ce{3NaOH(aq) + AlCl3(aq)} & \ce{<=> 3NaCl(aq) + Al(OH)3(s)}
+    \\
+    \ce{3Na+(aq) + 3OH-(aq) + Al^3+(aq) + 3Cl-(aq)} & \ce{<=> Al(OH)3(s) + 3Na+(aq) + 3Cl-(aq)}
+\end{align*}
+
+In the equation above there are three sodium and chloride ions that start in the aqueous state and end in the aqueous state. They have gone unchanged in this reaction. \emph{Net ionic equations} cancel out all of the ions which do not change in the reaction. These ions are known as \emph{spectator ions}. After removing the spectator ions, we are left with the net ionic equation below. 
+
+\begin{center}
+    \ce{3OH-(aq) + Al^3+(aq) <=> Al(OH)3(s)}
+\end{center}
+
+\subsection{Precipitation Reaction Practice}
+
+Write the Complete Ionic and Net Ionic equations for the precipitation reactions shown below. You will need to determine which product is the precipitate in order to do this. 
+
+5) \ce{AgNO3 + NaBr <=> AgBr + NaNO3}
+\parskip = 11cm
+
+6) \ce{2KOH + MgCl2 <=> Mg(OH)2 + 2KCl}
+
+7) \ce{Pb(C2H3O2)2 + Na2SO4 <=> 2NaC2H3O2 + PbSO4}
+
+
+\end{document}
